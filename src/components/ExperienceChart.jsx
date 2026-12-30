@@ -157,6 +157,7 @@ const logoHeight = 38 * logoScale;
 
                    <image
   href={company.logo}
+  xlinkHref={company.logo}
   x={logoX - logoWidth / 2}
   y={logoY - logoHeight / 2}
   width={logoWidth}
