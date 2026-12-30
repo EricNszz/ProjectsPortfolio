@@ -1,0 +1,131 @@
+
+/* =========================================
+   SETTLEMENT — PROJECT PANEL
+========================================= */
+
+.settlement-project {
+  width: 94%;
+  max-width: 1180px;
+  margin: 0 auto;
+  border: 1px solid var(--energy-border);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--surface-primary, #ffffff);
+  box-sizing: border-box;
+}
+
+.settlement-project * {
+  box-sizing: border-box;
+}
+
+.settlement-panel-header {
+  padding: 0 32px;
+  border-bottom: 1px solid var(--energy-border);
+}
+
+.settlement-header {
+  padding: 48px 0 64px;
+  border-bottom: none;
+}
+
+.settlement-header-content {
+  max-width: 850px;
+}
+
+.settlement-eyebrow {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--energy-muted);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.settlement-header h2 {
+  margin: 0;
+  color: var(--energy-text);
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+  font-weight: 650;
+}
+
+.settlement-subtitle {
+  max-width: 680px;
+  margin: 24px 0 18px;
+  color: var(--energy-muted);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.65;
+}
+
+.settlement-data-note {
+  display: inline-block;
+  color: var(--energy-muted);
+  font-size: 0.78rem;
+}
+
+/* EXPLORE / COLLAPSE */
+
+.settlement-panel-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 0 16px;
+  border: none;
+  border-top: 1px solid var(--energy-border);
+  background: transparent;
+  color: var(--energy-positive);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.settlement-panel-toggle:hover {
+ background: #19483e;
+  transform: translateY(-2px);
+}
+
+.settlement-toggle-icon {
+  display: inline-block;
+  font-size: 1.1rem;
+  transition: transform 0.25s ease;
+}
+
+.settlement-toggle-icon.rotated {
+  transform: rotate(180deg);
+}
+
+.settlement-project.collapsed .settlement-panel-header {
+  border-bottom: none;
+}
+
+.settlement-project.collapsed .settlement-header {
+  padding-bottom: 20px;
+}
+
+/* FULLSCREEN WORKSTATION CONTAINER */
+
+.settlement-panel-content {
+  width: 100%;
+  padding: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .settlement-panel-header {
+    padding: 0 18px;
+  }
+
+  .settlement-header {
+    padding: 36px 0 44px;
+  }
+
+  .settlement-panel-content {
+    padding: 0;
+  }
+}

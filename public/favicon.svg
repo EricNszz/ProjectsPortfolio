@@ -1,0 +1,18 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="13" fill="#263B50"/>
+<g transform="translate(0 4) scale(0.9)">
+  <!-- Qui inserisci i due path delle lettere E e N -->
+
+  <path
+    d="M9 46V18h18v6H16v5h10v6H16v5h11v6H9Z"
+    fill="#F4F0E8"
+  />
+
+  <path
+    d="M32 46V18h7l9 16V18h7v28h-7l-9-16v16h-7Z"
+    fill="#F4F0E8"
+  />
+  </g>
+<circle cx="57" cy="41" r="4.5" fill="#E96B4B"/>
+</svg>

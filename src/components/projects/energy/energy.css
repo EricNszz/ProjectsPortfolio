@@ -1,0 +1,577 @@
+
+
+/* =========================================
+   ENERGY — EXPANDABLE PROJECT PANEL
+========================================= */
+
+.energy-project {
+  width: 94%;
+  max-width: 1180px;
+  margin: 0 auto;
+  border: 1px solid var(--energy-border);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--surface-primary, #ffffff);
+}
+
+.energy-panel-header {
+  padding: 0 32px;
+  border-bottom: 1px solid var(--energy-border);
+}
+
+.energy-panel-header .energy-header {
+  padding: 36px 0 28px;
+  border-bottom: none;
+}
+
+.energy-panel-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 16px 0;
+  border: none;
+  border-top: 1px solid var(--energy-border);
+  background: transparent;
+  color: var(--energy-text);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.energy-panel-toggle:hover {
+ background: #19483e;
+  transform: translateY(-2px);
+}
+
+.energy-toggle-icon {
+  display: inline-block;
+  font-size: 1.1rem;
+  transition: transform 0.25s ease;
+}
+
+.energy-toggle-icon.rotated {
+  transform: rotate(180deg);
+}
+
+.energy-panel-content {
+  max-height: 75vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 32px;
+  scrollbar-width: thin;
+  scrollbar-color: #b8b8b0 transparent;
+  overscroll-behavior-y: auto;
+}
+
+.energy-panel-content::-webkit-scrollbar {
+  width: 7px;
+}
+
+.energy-panel-content::-webkit-scrollbar-thumb {
+  background: #b8b8b0;
+  border-radius: 10px;
+}
+
+.energy-project.collapsed .energy-panel-header {
+  border-bottom: none;
+}
+
+@media (max-width: 700px) {
+  .energy-panel-header {
+    padding: 0 18px;
+  }
+
+  .energy-panel-content {
+    padding: 0 18px;
+    max-height: 75vh;
+  }
+}
+
+
+.energy-project * {
+  box-sizing: border-box;
+}
+
+.energy-project p {
+  line-height: 1.65;
+}
+
+.energy-project h3,
+.energy-project h4 {
+  color: var(--energy-text);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.energy-header {
+  padding: 48px 0 64px;
+  border-bottom: 1px solid var(--energy-border);
+}
+
+.energy-header-content {
+  max-width: 850px;
+}
+
+.energy-eyebrow {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--energy-muted);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.energy-header h2 {
+  margin: 0;
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+  font-weight: 650;
+}
+
+.energy-subtitle {
+  max-width: 680px;
+  margin: 24px 0 18px;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  color: var(--energy-muted);
+}
+
+.energy-data-note {
+  display: inline-block;
+  color: var(--energy-muted);
+  font-size: 0.78rem;
+}
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.energy-section {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--energy-border);
+}
+
+.energy-section-heading {
+  max-width: 760px;
+  margin-bottom: 36px;
+}
+
+.energy-section-heading h3 {
+  margin: 0 0 14px;
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+}
+
+.energy-section-heading p {
+  max-width: 680px;
+  margin: 0;
+  color: var(--energy-muted);
+  font-size: 1rem;
+}
+
+.energy-section-caption {
+  margin: 24px 0 0;
+  color: var(--energy-muted);
+  font-size: 0.75rem;
+}
+
+
+/* =========================================
+   KPI BLOCKS
+========================================= */
+
+.energy-kpi {
+  padding: 32px;
+  background: var(--energy-surface);
+  border-radius: 4px;
+}
+
+.energy-kpi-label {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--energy-muted);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.energy-kpi-value {
+  display: block;
+  font-size: clamp(2.7rem, 6vw, 4.5rem);
+  line-height: 1;
+  letter-spacing: -0.055em;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.energy-kpi-variation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+  color: var(--energy-positive);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   COMPARISON AND SUMMARY
+========================================= */
+
+.energy-comparison,
+.energy-bridge-summary,
+.energy-customer-kpis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.energy-bridge-summary,
+.energy-customer-kpis {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.energy-comparison-item,
+.energy-bridge-summary > div,
+.energy-customer-kpis > div {
+  min-width: 0;
+  padding: 24px;
+  background: var(--energy-surface);
+  border-radius: 4px;
+}
+
+.energy-comparison-item strong,
+.energy-bridge-summary strong,
+.energy-customer-kpis strong {
+  display: block;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================
+   TABLES
+========================================= */
+
+.energy-data-table-wrapper,
+.energy-bridge-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.energy-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.energy-data-table th,
+.energy-data-table td {
+  padding: 15px 16px;
+  border-bottom: 1px solid var(--energy-border);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.energy-data-table th:first-child,
+.energy-data-table td:first-child {
+  text-align: left;
+}
+
+.energy-data-table th {
+  color: var(--energy-muted);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.energy-table-total td {
+  font-weight: 700;
+  border-top: 1px solid var(--energy-text);
+}
+
+
+/* =========================================
+   POSITIVE / NEGATIVE VALUES
+========================================= */
+
+.energy-project .positive {
+  color: var(--energy-positive);
+}
+
+.energy-project .negative {
+  color: var(--energy-negative);
+}
+
+
+/* =========================================
+   RECURRING EBITDA
+========================================= */
+
+.energy-recurring-result {
+  margin-top: 32px;
+  padding: 28px;
+  border-left: 3px solid var(--energy-accent);
+  background: var(--energy-surface);
+}
+
+.energy-recurring-result strong {
+  display: block;
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.energy-recurring-result p {
+  margin-bottom: 0;
+  color: var(--energy-muted);
+  font-size: 0.9rem;
+}
+
+.energy-non-recurring,
+.energy-customer-history,
+.energy-customer-movement,
+.energy-customer-segments {
+  margin-top: 36px;
+}
+
+.energy-non-recurring h4,
+.energy-customer-history h4,
+.energy-customer-movement h4,
+.energy-customer-segments h4 {
+  margin: 0 0 18px;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.energy-non-recurring ul,
+.energy-customer-segments ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.energy-non-recurring li,
+.energy-customer-segments li,
+.energy-movement-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--energy-border);
+  font-size: 0.9rem;
+}
+
+.energy-non-recurring li strong,
+.energy-customer-segments li strong,
+.energy-movement-row strong {
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================
+   MANAGEMENT CONCLUSION
+========================================= */
+
+.energy-management-priorities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.energy-priority {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 18px;
+  padding: 24px 0;
+  border-top: 1px solid var(--energy-border);
+}
+
+.energy-priority-number {
+  color: var(--energy-muted);
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
+.energy-priority h4 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.energy-priority p {
+  margin: 0 0 18px;
+  color: var(--energy-muted);
+  font-size: 0.9rem;
+}
+
+.energy-priority-kpi {
+  color: var(--energy-muted);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.energy-priority {
+  align-items: start;
+}
+
+.energy-priority-kpi {
+  display: inline-block;
+  line-height: 1.5;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+  .energy-header {
+    padding: 36px 0 44px;
+  }
+
+  .energy-section {
+    padding: 44px 0;
+  }
+
+  .energy-comparison,
+  .energy-bridge-summary,
+  .energy-customer-kpis,
+  .energy-management-priorities {
+    grid-template-columns: 1fr;
+  }
+
+  .energy-kpi {
+    padding: 24px;
+  }
+
+  .energy-data-table {
+    font-size: 0.8rem;
+  }
+
+  .energy-data-table th,
+  .energy-data-table td {
+    padding: 12px 10px;
+  }
+}
+.energy-project.collapsed .energy-panel-header .energy-header {
+  padding-bottom: 20px;
+}
+
+.energy-project.collapsed .energy-panel-toggle {
+  color: var(--energy-positive);
+  font-weight: 700;
+}
+
+.energy-project.collapsed .energy-panel-toggle:hover {
+  opacity: 1;
+}
+/* =========================================
+   KPI HIERARCHY
+========================================= */
+
+.energy-bridge-summary > div,
+.energy-customer-kpis > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 112px;
+}
+
+.energy-bridge-summary strong,
+.energy-customer-kpis strong {
+  margin-top: 8px;
+}
+/* =========================================
+   GROUP EBITDA CHART
+========================================= */
+
+.energy-chart {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 32px;
+  overflow: visible;
+}
+.energy-chart-section {
+  margin-top: 48px;
+}
+
+.energy-chart-section h4 {
+  margin-bottom: 8px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.energy-chart-section p {
+  margin-bottom: 0;
+  color: var(--energy-muted);
+  font-size: 13px;
+}
+.energy-chart-static {
+  overflow: visible;
+}
+.energy-chart-note {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #929892;
+  font-weight: 400;
+}
+.energy-non-recurring {
+  margin-top: 40px;
+  padding: 28px;
+  background: var(--energy-surface);
+  border-radius: 12px;
+}
+
+.energy-non-recurring h4 {
+  margin-bottom: 6px;
+}
+
+.energy-non-recurring .energy-chart-note {
+  margin-bottom: 0;
+}
+
+.energy-non-recurring .energy-chart {
+  margin-top: 16px;
+}
+
+.energy-non-recurring-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--energy-border);
+  color: var(--energy-muted);
+  font-size: 13px;
+}
+
+.energy-non-recurring-total strong {
+  color: var(--energy-text);
+  font-size: 18px;
+}
+.energy-non-recurring .energy-chart {
+  max-width: 760px;
+}
+
+
