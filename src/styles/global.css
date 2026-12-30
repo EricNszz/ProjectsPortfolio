@@ -968,23 +968,28 @@
  
 
 
-  /* KPI SECTION */
+/* ========================================
+   KPI SECTION
+======================================== */
+
 .university-kpis {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
   margin-top: 30px;
 }
-  /* UNIVERSITY KPI */
 
-  .university-kpi {
+/* UNIVERSITY KPI */
+
+.university-kpi {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 12px;
+  gap: 9px;
 
   min-width: 0;
-  padding: 24px 22px;
+  padding: 18px 18px;
+
   background: var(--uni-surface);
   border: 1px solid var(--uni-border);
   border-top: 3px solid var(--uni-text);
@@ -1010,8 +1015,8 @@ button.university-kpi:hover {
   background: #ffffff;
   border-color: #b8c5bb;
   border-top-color: var(--uni-accent);
-  transform: translateY(-3px);
-  box-shadow: 0 7px 18px rgba(38, 51, 48, 0.07);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(38, 51, 48, 0.06);
 }
 
 button.university-kpi.active {
@@ -1023,17 +1028,22 @@ button.university-kpi.active {
 
 .university-kpi span {
   color: var(--uni-muted);
-  font-size: 0.72rem;
+  font-size: 0.66rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.045em;
+  line-height: 1.35;
   text-transform: uppercase;
+  min-height: 2.7em;
+  display: flex;
+  align-items: flex-start;
 }
 
 .university-kpi strong {
   color: var(--uni-text);
-  font-size: clamp(1.5rem, 2.5vw, 2.35rem);
+  font-size: clamp(1.4rem, 2.2vw, 2.1rem);
   font-weight: 600;
   line-height: 1.1;
+  white-space: nowrap;
 }
 
 .university-kpi small {
@@ -1060,46 +1070,29 @@ button.university-kpi.active {
 
   /* RESPONSIVE */
 
-  @media (max-width: 900px) {
-    .university-project {
-      padding: 35px;
-    }
-
-    .university-kpis {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+ 
+@media (max-width: 900px) {
+  .university-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
-    .university-kpi:nth-child(2) {
-      border-right: none;
-    }
-
-    .university-kpi:nth-child(3),
-    .university-kpi:nth-child(4) {
-      border-top: 1px solid var(--uni-border);
-    }
-
-    .university-kpi:nth-child(3) {
-      padding-left: 0;
-    }
+@media (max-width: 600px) {
+  .university-kpi {
+    padding: 17px 12px;
+    gap: 8px;
   }
 
-  @media (max-width: 600px) {
-   
+  .university-kpi span {
+  min-height: 2.7em;
+  display: flex;
+  align-items: flex-start;
+}
 
-    .university-header h2 {
-      font-size: 2rem;
-    }
-
-  
-
-    .university-kpi {
-      padding: 20px 12px;
-    }
-
-    .university-kpi strong {
-      font-size: 1.55rem;
-    }
+  .university-kpi strong {
+    font-size: 1.45rem;
   }
+}
 
   /* UNIVERSITY — ENROLLMENT TREND */
 
