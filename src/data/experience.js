@@ -15,7 +15,7 @@ const experiences = [
         years: 2,
         durationLabel: "2 years",
         color: "#C8B9B0",
-        logo: "/logos/Istituto%20Marangoni.webp"
+        logo: `${import.meta.env.BASE_URL}logos/Istituto%20Marangoni.webp`
       },
       {
         id: "ied",
@@ -23,7 +23,7 @@ const experiences = [
         years: 1.5,
         durationLabel: "1.5 years",
         color: "#C77F85",
-        logo: "/logos/IED.webp"
+        logo: `${import.meta.env.BASE_URL}logos/IED.webp`
       }
     ],
     activities: [
@@ -48,7 +48,7 @@ const experiences = [
         years: 1.5,
         durationLabel: "1.5 years",
         color: "#398B59",
-        logo: "/logos/GreenFlex.svg"
+        logo: `${import.meta.env.BASE_URL}logos/GreenFlex.svg`
       },
       {
         id: "a2a",
@@ -56,7 +56,7 @@ const experiences = [
         years: 0.5,
         durationLabel: "6 months",
         color: "#009FDA",
-        logo: "/logos/A2A.png"
+        logo: `${import.meta.env.BASE_URL}logos/A2A.png`
       }
     ],
     activities: [
@@ -81,7 +81,7 @@ const experiences = [
         years: 0.5,
         durationLabel: "6 months",
         color: "#BDB1D4",
-        logo: "/logos/Borsa%20Italiana.png"
+        logo: `${import.meta.env.BASE_URL}logos/Borsa%20Italiana.png`
       }
     ],
     activities: []
