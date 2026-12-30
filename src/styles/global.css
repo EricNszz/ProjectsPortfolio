@@ -73,7 +73,9 @@
   width: 100%;
   max-width: 1320px;
   margin: 0 auto;
-  padding: 55px 0;
+  .hero-content {
+  padding: 20px 0 55px;
+}
 
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
@@ -112,7 +114,7 @@
 
 .scroll-link {
   display: inline-block;
-  margin-top: 45px;
+  margin-top: 25px;
   color: var(--utilities);
   font-size: 11px;
   letter-spacing: 1.5px;
@@ -147,16 +149,7 @@
 }
 
 
-  .scroll-link {
-    display: inline-block;
-    margin-top: 55px;
-    color: var(--utilities);
-    font-size: 11px;
-    letter-spacing: 1.5px;
-    text-decoration: none;
-    border-bottom: 1px solid #a9b5aa;
-    padding-bottom: 8px;
-  }
+  
 
   .journey {
     min-height: 100vh;

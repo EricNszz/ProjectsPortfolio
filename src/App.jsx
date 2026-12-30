@@ -73,9 +73,7 @@ useEffect(() => {
 
       {/* INTRODUZIONE */}
       <section className="hero">
-        <nav className="navigation">
-          <span>EN — PORTFOLIO</span>
-        </nav>
+        
 
        <div className="hero-content">
   <div className="hero-copy">
