@@ -491,23 +491,21 @@
 }
 
 .contact-link-icon {
-  width: 17px;
-  height: 17px;
-  flex-shrink: 0;
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
   color: #80afa4;
-
-  transition:
-    color 0.25s ease,
-    transform 0.25s ease;
+  opacity: 0.9;
 }
 
-.contact-link:hover {
+.contact-links .contact-link:hover {
   color: #80afa4;
+  transform: none;
 }
 
-.contact-link:hover .contact-link-icon {
-  color: #80afa4;
-  transform: scale(1.08);
+.contact-links .contact-link:hover .contact-link-icon {
+  color: #E96B4B;
 }
 
 /* CONTACT FOOTER */
@@ -1453,15 +1451,7 @@ button.university-kpi.active {
     pointer-events: none;
   }
 
-  .contact-links a {
-    transition:
-      background-color 350ms ease,
-      transform 350ms ease;
-  }
-
-  .contact-links a:hover {
-    transform: translateX(5px);
-  }
+ 
 
 
   .registration-bar:hover {
