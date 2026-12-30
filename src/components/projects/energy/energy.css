@@ -82,6 +82,7 @@
   overflow-y: auto;
   overscroll-behavior: contain;
   padding: 0 32px;
+  background: #f2f2ef;
   scrollbar-width: thin;
   scrollbar-color: #b8b8b0 transparent;
   overscroll-behavior-y: auto;
