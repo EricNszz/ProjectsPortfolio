@@ -3217,7 +3217,7 @@ margin: 40px auto 0;
   isolation: isolate;
   overflow: hidden;
 
-  animation: cta-attention 2.5s ease-in-out infinite;
+  
   transition: background 180ms ease, border-color 180ms ease;
 }
 
@@ -3242,6 +3242,25 @@ margin: 40px auto 0;
 .energy-toggle-icon.rotated,
 .settlement-toggle-icon.rotated {
   transform: rotate(180deg);
+}
+
+/* Settlement CTA — animation only when closed */
+.settlement-panel-toggle:not(.is-open) {
+  animation: cta-attention 3.5s ease-in-out infinite;
+}
+
+.settlement-panel-toggle:not(.is-open)::after {
+  animation: cta-sweep 3.5s ease-in-out infinite;
+}
+
+/* Stop all effects when the case study is open */
+.settlement-panel-toggle.is-open {
+  animation: none;
+}
+
+.settlement-panel-toggle.is-open::after {
+  animation: none;
+  opacity: 0;
 }
 
 /* Energy label */
@@ -3298,6 +3317,27 @@ margin: 40px auto 0;
   50% {
     translate: 0 -2px;
   }
+}
+
+/* CLOSED STATE — ATTENTION */
+
+.university-panel-toggle:not(.is-open) {
+  animation: cta-attention 3.5s ease-in-out infinite;
+}
+
+.university-panel-toggle:not(.is-open)::after {
+  animation: cta-sweep 3.5s ease-in-out infinite;
+}
+
+/* OPEN STATE — STATIC */
+
+.university-panel-toggle.is-open {
+  animation: none;
+}
+
+.university-panel-toggle.is-open::after {
+  animation: none;
+  opacity: 0;
 }
 
 

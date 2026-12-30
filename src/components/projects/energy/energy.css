@@ -46,6 +46,27 @@
   transform: translateY(-2px);
 }
 
+/* ENERGY — CLOSED STATE */
+
+.energy-panel-toggle:not(.is-open) {
+  animation: cta-attention 3.5s ease-in-out infinite;
+}
+
+.energy-panel-toggle:not(.is-open)::after {
+  animation: cta-sweep 3.5s ease-in-out infinite;
+}
+
+/* ENERGY — OPEN STATE */
+
+.energy-panel-toggle.is-open {
+  animation: none;
+}
+
+.energy-panel-toggle.is-open::after {
+  animation: none;
+  opacity: 0;
+}
+
 .energy-toggle-icon {
   display: inline-block;
   font-size: 1.1rem;

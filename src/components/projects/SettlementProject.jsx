@@ -33,13 +33,12 @@ function SettlementProject() {
 
           </div>
         </div>
-
-        <button
-          className="settlement-panel-toggle"
-          onClick={() => setIsExpanded((current) => !current)}
-          aria-expanded={isExpanded}
-          aria-controls="settlement-panel-content"
-        >
+<button
+  className={`settlement-panel-toggle ${isExpanded ? "is-open" : ""}`}
+  onClick={() => setIsExpanded((current) => !current)}
+  aria-expanded={isExpanded}
+  aria-controls="settlement-panel-content"
+>
           <span>
             {isExpanded ? "Collapse case study" : "Explore the case study"}
           </span>

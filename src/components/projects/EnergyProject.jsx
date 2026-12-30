@@ -21,7 +21,7 @@ function EnergyProject() {
         <EnergyHeader />
 
         <button
-  className="energy-panel-toggle"
+  className={`energy-panel-toggle ${isExpanded ? "is-open" : ""}`}
   onClick={() => setIsExpanded((current) => !current)}
   aria-expanded={isExpanded}
   aria-controls="energy-panel-content"

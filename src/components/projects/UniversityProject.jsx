@@ -164,7 +164,7 @@ function UniversityProject() {
         </div>
 
         <button
-          className="university-panel-toggle"
+          className={`university-panel-toggle ${isExpanded ? "is-open" : ""}`}
           onClick={() => setIsExpanded(current => !current)}
           aria-expanded={isExpanded}
           aria-controls="university-panel-content"
