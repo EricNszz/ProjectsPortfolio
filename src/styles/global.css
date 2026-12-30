@@ -3776,3 +3776,29 @@ button:hover .explore-analysis-icon {
   color: #E96B4B;
   transform: translate(2px, -2px);
 }
+
+.metrics-instruction {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 28px 0 20px;
+  color: #77817b;
+}
+
+.metrics-instruction-label {
+  color: #64847B;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.metrics-instruction-text {
+  font-size: 0.76rem;
+  letter-spacing: 0.01em;
+}
+
+.metrics-instruction-line {
+  width: 35px;
+  height: 1px;
+  background: #d5d9d4;
+}

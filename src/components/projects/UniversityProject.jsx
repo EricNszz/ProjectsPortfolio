@@ -324,7 +324,12 @@ function UniversityProject() {
             </div>
 
             <main className="university-main">
-
+<p className="metrics-instruction">
+  <span className="metrics-instruction-label">EXPLORE</span>
+  <span className="metrics-instruction-text">
+    Select a metric to explore its analysis
+  </span>
+</p>
               <div className="university-kpis">
 
                 <button
