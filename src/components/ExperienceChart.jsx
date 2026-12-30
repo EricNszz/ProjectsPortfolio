@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { pie, arc } from "d3";
 
 import experiences, { displayYears } from "../data/experience.js";
@@ -15,6 +15,16 @@ function ExperienceChart() {
   a2a: 1.5,
   borsa: 0.9
 };
+useEffect(() => {
+  const logos = experiences.flatMap((experience) =>
+    experience.companies.map((company) => company.logo)
+  );
+
+  logos.forEach((src) => {
+    const img = new Image();
+    img.src = src;
+  });
+}, []);
 
   // Fette principali: Education, Utilities, Settlement
   const slices = pie()
