@@ -236,6 +236,7 @@ const logoHeight = 38 * logoScale;
       {/* LEGENDA */}
       <div className="experience-legend">
         <div className="legend-group">
+          <br />
           <p className="legend-heading">CORE EXPERIENCE</p>
 
           {experiences
