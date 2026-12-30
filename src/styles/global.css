@@ -3757,3 +3757,22 @@ margin: 40px auto 0;
 .experience-chart .chart-container {
   margin-bottom: -100px;
 }
+
+.explore-analysis {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.explore-analysis-icon {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  color: #80afa4;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+button:hover .explore-analysis-icon {
+  color: #E96B4B;
+  transform: translate(2px, -2px);
+}
