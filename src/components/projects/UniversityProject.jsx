@@ -345,19 +345,7 @@ function UniversityProject() {
                 >
                   <span>Total enrolled students</span>
                   <strong>{formatNumber(totalStudents)}</strong>
-                  <small>Explore analysis <svg
-    className="explore-analysis-icon"
-    viewBox="0 0 16 16"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.4"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M3 13 13 3" />
-    <path d="M5 3h8v8" />
-  </svg></small>
+                  
                 </button>
 
                 <button
@@ -373,19 +361,7 @@ function UniversityProject() {
                 >
                   <span>Total revenue</span>
                   <strong>{formatCompactCurrency(totalRevenue)}</strong>
-                  <small>Explore analysis <svg
-    className="explore-analysis-icon"
-    viewBox="0 0 16 16"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.4"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M3 13 13 3" />
-    <path d="M5 3h8v8" />
-  </svg></small>
+                  
                 </button>
 
                 <button
@@ -401,19 +377,7 @@ function UniversityProject() {
                 >
                   <span>Teaching Costs</span>
                   <strong>{formatCompactCurrency(totalTeachingCosts)}</strong>
-                  <small>Explore analysis <svg
-    className="explore-analysis-icon"
-    viewBox="0 0 16 16"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.4"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M3 13 13 3" />
-    <path d="M5 3h8v8" />
-  </svg></small>
+                  
                 </button>
 
                 <button
@@ -444,19 +408,7 @@ function UniversityProject() {
                         })}% of revenue`
                       : "—"}
                   </small>
-                  <small>Explore analysis <svg
-    className="explore-analysis-icon"
-    viewBox="0 0 16 16"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.4"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M3 13 13 3" />
-    <path d="M5 3h8v8" />
-  </svg></small>
+                  
                 </button>
 
               </div>
