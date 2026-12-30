@@ -29,24 +29,48 @@ useEffect(() => {
 }, []);
   return (
     <main id="top">
-  <nav
+  
+<nav
   className={`fixed-contact ${contactVisible ? "contact-visible" : ""}`}
   aria-label="Contact links"
 >
-    <span>GET IN TOUCH</span>
+  <span>GET IN TOUCH</span>
 
-    <a href="mailto:eric.nasazzi@gmail.com">
-      Email ↗
-    </a>
-
-    <a
-      href="https://www.linkedin.com/in/eric-nasazzi/"
-      target="_blank"
-      rel="noreferrer"
+  <a href="mailto:eric.nasazzi@gmail.com" aria-label="Send an email">
+    <svg
+      className="fixed-contact-icon"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
     >
-      LinkedIn ↗
-    </a>
-  </nav>
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3 7 9 7 9-7" />
+    </svg>
+    <span className="fixed-contact-label">EMAIL</span>
+  </a>
+
+  <a
+    href="https://www.linkedin.com/in/eric-nasazzi/"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Connect on LinkedIn"
+  >
+    <svg
+      className="fixed-contact-icon fixed-contact-linkedin"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.23 0Z" />
+    </svg>
+    <span className="fixed-contact-label">LINKEDIN</span>
+  </a>
+</nav>
+
       {/* INTRODUZIONE */}
       <section className="hero">
         <nav className="navigation">

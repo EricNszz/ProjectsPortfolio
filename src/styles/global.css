@@ -575,6 +575,34 @@
   color: #80afa4;
 }
 
+
+.fixed-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fixed-contact-icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: #80afa4;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.fixed-contact a:hover .fixed-contact-icon {
+  color: #E96B4B;
+  transform: translateY(-1px);
+}
+
+.fixed-contact-label {
+  color: inherit !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.04em !important;
+}
+
+
 /* ========================================
    RESPONSIVE
 ======================================== */
