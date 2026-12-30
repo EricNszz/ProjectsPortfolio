@@ -66,13 +66,13 @@ useEffect(() => {
       Turning scattered data into clear visual stories.
     </p>
 
-
+<HeroVisualization />
     <a href="#journey" className="scroll-link">
       EXPLORE MY WORK ↓
     </a>
   </div>
 
-  <HeroVisualization />
+  
 </div>
 
         <div className="hero-footer">
