@@ -22,7 +22,7 @@ function BusinessUnitEbitdaChart() {
     color: "#E91E63",
   },
   {
-    key: "environment",
+    key: "ambiente",
     label: "Circular",
     color: "#43A047",
   },

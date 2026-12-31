@@ -6,7 +6,7 @@ const unitLabels = [
   { key: "market", label: "Market" },
   { key: "generationTrading", label: "Generation & Trading" },
   { key: "smartInfrastructures", label: "Smart Infrastructures" },
-  { key: "environment", label: "Environment" },
+  { key: "ambiente", label: "Ambiente" },
 ];
 
 function formatNumber(value) {

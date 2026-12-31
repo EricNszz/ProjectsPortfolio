@@ -83,6 +83,15 @@ function GroupEbitdaChart() {
         labelFontSize: 11,
         format: ",.0f",
         tickCount: 5,
+        encode: {
+    labels: {
+      update: {
+        text: {
+          signal: "replace(format(datum.value, ',.0f'), /,/g, '.')"
+        }
+      }
+    }
+  }
       },
     ],
 

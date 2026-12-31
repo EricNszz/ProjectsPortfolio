@@ -39,7 +39,7 @@ function MarketAnalysis() {
 
   <p>
     Breakdown of the factors contributing to the change
-    in Market EBITDA between 2024 and 2025.
+    in Market EBITDA between 2024 and 2025 (figures in M€).
   </p>
 
   <MarketEbitdaBridgeChart />

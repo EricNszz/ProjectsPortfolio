@@ -3828,3 +3828,7 @@ button:hover .explore-analysis-icon {
   height: 1px;
   background: #d5d9d4;
 }
+
+.university-panel-content[hidden] {
+  display: none !important;
+}

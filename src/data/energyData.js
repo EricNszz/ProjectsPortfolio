@@ -6,7 +6,7 @@ export const businessUnits = {
   market: [390, 382, 431, 420, 510],
   generationTrading: [668, 725, 712, 752, 765],
   smartInfrastructures: [342, 365, 372, 390, 402],
-  environment: [500, 486, 518, 535, 520],
+  ambiente: [500, 486, 518, 535, 520],
   corporate: [-60, -63, -65, -67, -72],
 };
 

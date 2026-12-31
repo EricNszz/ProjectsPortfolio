@@ -12,7 +12,7 @@ import CustomerMovementChart from "./CustomerMovementChart";
 function formatNumber(value) {
   return Math.round(value)
     .toString()
-    .replace(/\B(?=(\d{3})+(?!\d))/g, "");
+    .replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 }
 
 function CustomerAnalysis() {

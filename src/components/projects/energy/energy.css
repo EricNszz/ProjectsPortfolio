@@ -722,5 +722,7 @@
     animation: none;
   }
 }
-
+.energy-panel-content[hidden] {
+  display: none !important;
+}
 

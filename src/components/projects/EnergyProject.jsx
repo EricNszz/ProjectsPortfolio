@@ -1,24 +1,24 @@
 
-import { useState, useEffect } from "react";
+import { lazy, Suspense, useState, useEffect } from "react";
 
 import EnergyHeader from "./energy/EnergyHeader";
-import EbitdaOverview from "./energy/EbitdaOverview";
-import BusinessUnitAnalysis from "./energy/BusinessUnitAnalysis";
-import EbitdaBridge from "./energy/EbitdaBridge";
-import MarketAnalysis from "./energy/MarketAnalysis";
-import CustomerAnalysis from "./energy/CustomerAnalysis";
-import ManagementConclusion from "./energy/ManagementConclusion";
 
 import "./energy/energy.css";
 
+const EnergyProjectContent = lazy(() =>
+  import("./EnergyProjectContent.jsx")
+);
+
 function EnergyProject() {
   const [isExpanded, setIsExpanded] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
   const [showDesktopNotice, setShowDesktopNotice] = useState(false);
 
   useEffect(() => {
     if (!isExpanded) return;
 
     const isMobile = window.matchMedia("(max-width: 700px)").matches;
+
     const noticeDismissed =
       sessionStorage.getItem("energy-desktop-notice-dismissed") === "true";
 
@@ -32,15 +32,28 @@ function EnergyProject() {
     sessionStorage.setItem("energy-desktop-notice-dismissed", "true");
   };
 
-  return (
-    <section className={`energy-project ${isExpanded ? "expanded" : "collapsed"}`}>
+  function handleToggle() {
+    if (!hasOpened) {
+      setHasOpened(true);
+    }
 
+    setIsExpanded(current => !current);
+  }
+
+  return (
+    <section
+      className={`energy-project ${
+        isExpanded ? "expanded" : "collapsed"
+      }`}
+    >
       <div className="energy-panel-header">
         <EnergyHeader />
 
         <button
-          className={`energy-panel-toggle ${isExpanded ? "is-open" : ""}`}
-          onClick={() => setIsExpanded((current) => !current)}
+          className={`energy-panel-toggle ${
+            isExpanded ? "is-open" : ""
+          }`}
+          onClick={handleToggle}
           aria-expanded={isExpanded}
           aria-controls="energy-panel-content"
         >
@@ -48,7 +61,11 @@ function EnergyProject() {
             {isExpanded ? "Collapse case study" : "Explore the case study"}
           </span>
 
-          <span className={`energy-toggle-icon ${isExpanded ? "rotated" : ""}`}>
+          <span
+            className={`energy-toggle-icon ${
+              isExpanded ? "rotated" : ""
+            }`}
+          >
             ↓
           </span>
         </button>
@@ -64,7 +81,7 @@ function EnergyProject() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="energy-notice-title"
-            onClick={(event) => event.stopPropagation()}
+            onClick={event => event.stopPropagation()}
           >
             <button
               className="energy-notice-close"
@@ -98,20 +115,23 @@ function EnergyProject() {
         </div>
       )}
 
-      {isExpanded && (
+      {hasOpened && (
         <div
           className="energy-panel-content"
           id="energy-panel-content"
+          hidden={!isExpanded}
         >
-          <EbitdaOverview />
-          <BusinessUnitAnalysis />
-          <EbitdaBridge />
-          <MarketAnalysis />
-          <CustomerAnalysis />
-          <ManagementConclusion />
+          <Suspense
+            fallback={
+              <div className="energy-loading">
+                Loading analysis...
+              </div>
+            }
+          >
+            <EnergyProjectContent />
+          </Suspense>
         </div>
       )}
-
     </section>
   );
 }

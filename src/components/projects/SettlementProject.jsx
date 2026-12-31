@@ -1,12 +1,23 @@
 
-import { useState } from "react";
-
-import SettlementWorkstation from "./settlement/workstation/SettlementWorkstation";
+import { lazy, Suspense, useState } from "react";
 
 import "./settlement/settlement.css";
 
+const SettlementWorkstation = lazy(() =>
+  import("./settlement/workstation/SettlementWorkstation")
+);
+
 function SettlementProject() {
   const [isExpanded, setIsExpanded] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
+
+  function handleToggle() {
+    if (!hasOpened) {
+      setHasOpened(true);
+    }
+
+    setIsExpanded(current => !current);
+  }
 
   return (
     <section
@@ -15,10 +26,8 @@ function SettlementProject() {
       }`}
     >
       <div className="settlement-panel-header">
-
         <div className="settlement-header">
           <div className="settlement-header-content">
-
             <span className="settlement-eyebrow">
               PROJECT 03 — SECURITIES SETTLEMENT
             </span>
@@ -30,15 +39,17 @@ function SettlementProject() {
               settlement efficiency, fail management and
               participant risk.
             </p>
-
           </div>
         </div>
-<button
-  className={`settlement-panel-toggle ${isExpanded ? "is-open" : ""}`}
-  onClick={() => setIsExpanded((current) => !current)}
-  aria-expanded={isExpanded}
-  aria-controls="settlement-panel-content"
->
+
+        <button
+          className={`settlement-panel-toggle ${
+            isExpanded ? "is-open" : ""
+          }`}
+          onClick={handleToggle}
+          aria-expanded={isExpanded}
+          aria-controls="settlement-panel-content"
+        >
           <span>
             {isExpanded ? "Collapse case study" : "Explore the case study"}
           </span>
@@ -51,20 +62,27 @@ function SettlementProject() {
             ↓
           </span>
         </button>
-
       </div>
 
-      {isExpanded && (
+      {hasOpened && (
         <div
           id="settlement-panel-content"
           className="settlement-panel-content"
+          hidden={!isExpanded}
         >
-          <SettlementWorkstation
-            onExit={() => setIsExpanded(false)}
-          />
+          <Suspense
+            fallback={
+              <div className="settlement-loading">
+                Loading workstation...
+              </div>
+            }
+          >
+            <SettlementWorkstation
+              onExit={() => setIsExpanded(false)}
+            />
+          </Suspense>
         </div>
       )}
-
     </section>
   );
 }

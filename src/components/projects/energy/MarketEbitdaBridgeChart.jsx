@@ -35,8 +35,8 @@ function MarketEbitdaBridgeChart() {
       lower: Math.min(start, end),
       upper: Math.max(start, end),
       valueFormatted: isTotal
-        ? `${formatItalianNumber(item.value)}k`
-        : `${item.value > 0 ? "+" : ""}${formatItalianNumber(item.value)}k`,
+        ? `${formatItalianNumber(item.value)}`
+        : `${item.value > 0 ? "+" : ""}${formatItalianNumber(item.value)}`,
     };
   });
 
